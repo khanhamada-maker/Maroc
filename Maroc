@@ -1,0 +1,22 @@
+#EXTM3U
+
+#EXTINF:-1,Al Aoula (الأولى)
+https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/al_aoula/hls_snrt/al_aoula.m3u8
+
+#EXTINF:-1,2M Monde
+https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/2m_monde/hls_snrt/2m_monde.m3u8
+
+#EXTINF:-1,Arryadia (الرياضية)
+https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/arryadia/hls_snrt/arryadia.m3u8
+
+#EXTINF:-1,Al Maghribia (المغربية)
+https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/al_maghribia/hls_snrt/al_maghribia.m3u8
+
+#EXTINF:-1,Assadissa (السادسة)
+https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/assadissa/hls_snrt/assadissa.m3u8
+
+#EXTINF:-1,Tamazight (الأمازيغية)
+https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/tamazight/hls_snrt/tamazight.m3u8
+
+#EXTINF:-1,Laayoune TV
+https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/laayoune_tv/hls_snrt/laayoune_tv.m3u8
